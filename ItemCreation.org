@@ -1,0 +1,20 @@
+You can create and customize almost all kind of item. 
+Some items have special flags which add more options for customization.
+
+*Common flags:*
+  - id :> This flag changes the type of item.
+  - data :> This flag changes the durability of the item =data: 0=
+  - name :> This flag changes the name of the item. =name: &cCustom Name=
+  - lore :> This list changes the lore of the item. 
+  - flag :> This list adds item flags to the item. 
+  - unbreakable :> This flag and the unbreakable tag to the item. Works only for MC1.9+ =unbreakable: true=
+  - enchant :> This list adds enchantments with their level to the item
+
+Example:
+  lore:
+    - '&4This egg will spawn both a geared zombie'
+    - '&4And a custom creeper, because why not?'
+  #You can use :> hide_attribute - hide_destroys - hide_enchants - hide_placed_on - hide_potion_effects - hide_unbreakable
+  flag: 
+    - hide_destroys
+    - hide_placed_on
