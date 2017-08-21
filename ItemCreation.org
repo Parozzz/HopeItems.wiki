@@ -1,5 +1,4 @@
-You can create and customize almost all kind of item. 
-Some items have special flags which add more options for customization.
+You can create and customize almost all kind of item. Some items have special flags which add more options for customization. All the names are not caps sensitive (damage_all = daMAGE_aLL)
 
 *Common flags:*
 - [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html][id]] :> This flag changes the type of item.
