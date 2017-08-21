@@ -16,7 +16,7 @@ flag:
   - hide_destroys
   - hide_placed_on
 #+END_EXAMPLE
-- unbreakable :> This flag and the unbreakable tag to the item. Works only for MC1.9+ =unbreakable: true=
+- unbreakable :> This flag and the unbreakable tag to the item. MC1.9+ =unbreakable: true=
 - enchant :> This list adds enchantments with their level to the item. [[[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html][EnchantmentName]] ; Level]
 #+BEGIN_EXAMPLE 
 enchant:
@@ -30,7 +30,7 @@ enchant:
 
 
 *Potions / Lingering Potion / Tipped Arrows:*
-- PotionEffect :> This list add custom potion effects to the potion  [[[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html][PotionType]]; Duration ; Level]
+- PotionEffect :> This list add custom potion effects to the potion  [[[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html][PotionType]] ; Duration ; Level]
 #+BEGIN_EXAMPLE 
 PotionEffect:
  - DAMAGE_RESISTANCE;300;2
