@@ -23,7 +23,7 @@ enchant:
   - damage_all;3
   - dig_speed;5
 #+END_EXAMPLE
-- attribute :> This list adds some NBT attributes to the item [AttributeName ; Slot ; Value]
+- attribute :> This list adds NBT attributes to the item [AttributeName ; Slot ; Value]
 #+BEGIN_EXAMPLE 
   attributes:
     - max_health;mainhand;2.5               #[AttributeName ; Slot ; Value]
