@@ -36,7 +36,7 @@ PotionEffect:
  - DAMAGE_RESISTANCE;300;2
  - FIRE_RESISTANCE;300;1
 #+END_EXAMPLE
-- [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Color.html][color]] :> This flag change the color of potion. Works for MC1.11+ =color: aqua=
+- [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Color.html][color]] :> This flag change the color of potion. MC1.11+ =color: aqua=
 
 
 *1.8 Potions:*
