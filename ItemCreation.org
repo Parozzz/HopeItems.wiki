@@ -16,18 +16,46 @@ flag:
   - hide_destroys
   - hide_placed_on
 #+END_EXAMPLE
-- unbreakable :> This flag and the unbreakable tag to the item. MC1.9+ =unbreakable: true=
+- unbreakable :> This flag adds the unbreakable tag to the item. MC1.9+ =unbreakable: true=
 - enchant :> This list adds enchantments with their level to the item. [[[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html][EnchantmentName]] ; Level]
 #+BEGIN_EXAMPLE 
 enchant:
   - damage_all;3
   - dig_speed;5
 #+END_EXAMPLE
-
+- attribute :> This list adds some NBT attributes to the item [AttributeName ; Slot ; Value]
+#+BEGIN_EXAMPLE 
+  attributes:
+    - max_health;mainhand;2.5               #[AttributeName ; Slot ; Value]
+    - knockback_resistance;mainhand;0.1
+    - movement_speed;mainhand;0.2
+    - armor;mainhand;3
+    - luck;mainhand;3
+    #This does works only on Minecraft 1.9+
+    - armor_toughtness;mainhand;3
+    - attack_damage;mainhand;3 
+    - attack_speed;mainhand;3
+    #AttributeNames :> max_health - knockback_resistance - movement_speed - armor - luck
+    #This does works only for MC 1.9+ :> armor_toughtness - attack_damage - attack_speed
+    
+    #Slots :> mainhand - feet - legs - chest - head 
+    #Only for MC 1.9+ :> offhand
+#+END_EXAMPLE
+- canPlaceOn :> This list add values to the adventure mode NBT tag "canPlaceOn" 
+#+BEGIN_EXAMPLE 
+  canPlaceOn: 
+    - lapis_block 
+    - iron_block
+#+END_EXAMPLE
+- canDestroy :> This list add  values to the adventure mode NBT tag "canDestroy"
+#+BEGIN_EXAMPLE 
+  canDestroy: 
+    - lapis_block 
+    - iron_block
+#+END_EXAMPLE
 
 *Monster Eggs:*
 - data :> This flag change the spawned type of the egg. =data: CREEPER=
-
 
 *Potions / Lingering Potion / Tipped Arrows:*
 - PotionEffect :> This list add custom potion effects to the potion  [[[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html][PotionType]] ; Duration ; Level]
