@@ -40,5 +40,5 @@ PotionEffect:
 
 
 *1.8 Potions:*
-- type :> The type of the potion [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html][Click]] =type: water= *THIS IS NEEDED FOR CREATING 1.8 POTIONS*
+- [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html][type]] :> The type of the potion *THIS IS NEEDED FOR CREATING 1.8 POTIONS* =type: water= 
 
