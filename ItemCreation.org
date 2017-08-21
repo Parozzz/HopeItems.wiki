@@ -2,19 +2,40 @@ You can create and customize almost all kind of item.
 Some items have special flags which add more options for customization.
 
 *Common flags:*
-  - id :> This flag changes the type of item.
-  - data :> This flag changes the durability of the item =data: 0=
-  - name :> This flag changes the name of the item. =name: &cCustom Name=
-  - lore :> This list changes the lore of the item. 
-  - flag :> This list adds item flags to the item. 
-  - unbreakable :> This flag and the unbreakable tag to the item. Works only for MC1.9+ =unbreakable: true=
-  - enchant :> This list adds enchantments with their level to the item
+- [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html][id]] :> This flag changes the type of item.
+- data :> This flag changes the durability of the item =data: 0=
+- name :> This flag changes the name of the item. =name: &cCustom Name=
+- lore :> This list changes the lore of the item.
+#+BEGIN_EXAMPLE 
+lore:
+  - '&cFirst line of lore'
+  - '&4Second line of lore'
+#+END_EXAMPLE
+- [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html][flag]] :> This list adds item flags to the item.
+#+BEGIN_EXAMPLE 
+flag: 
+  - hide_destroys
+  - hide_placed_on
+#+END_EXAMPLE
+- unbreakable :> This flag and the unbreakable tag to the item. Works only for MC1.9+ =unbreakable: true=
+- enchant :> This list adds enchantments with their level to the item. [[[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html][EnchantmentName]] ; Level]
+#+BEGIN_EXAMPLE 
+enchant:
+  - damage_all;3
+  - dig_speed;5
+#+END_EXAMPLE
 
-Example:
-  lore:
-    - '&4This egg will spawn both a geared zombie'
-    - '&4And a custom creeper, because why not?'
-  #You can use :> hide_attribute - hide_destroys - hide_enchants - hide_placed_on - hide_potion_effects - hide_unbreakable
-  flag: 
-    - hide_destroys
-    - hide_placed_on
+*Monster Eggs:*
+- data :> This flag and the spawned type of the egg. =data: CREEPER=
+
+*Potions / Lingering Potion / Tipped Arrows:*
+- PotionEffect :> This list add custom potion effects to the potion  [[[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html][PotionType]]; Duration ; Level]
+#+BEGIN_EXAMPLE 
+PotionEffect:
+ - DAMAGE_RESISTANCE;300;2
+ - FIRE_RESISTANCE;300;1
+#+END_EXAMPLE
+- [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Color.html][color]] :> This flag change the color of potion. Works for MC1.11+ =color: aqua=
+*1.8 Potions:*
+- type :> The type of the potion [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html][Click]] =type: water= *THIS IS NEEDED FOR CREATING 1.8 POTIONS*
+
