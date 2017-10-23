@@ -30,3 +30,6 @@ Sometimes, lists can be composed by two type of lines
   - attribute: type:attack_damage,value:0~2048
 </code></pre>Some of this lines are composed the same as the descripted before, some others does not have composed values.
 <pre><code>ride: spider</code></pre> This line does not have any arguments, it only has the value for the main header.
+
+Some values can be randomized. When this is possible, you will find a note on such value. If you want a randomized value, you can use the characted "~". For example:
+<pre><code>value:12~15</code></pre> will have it's value randomized between 12 and 15
