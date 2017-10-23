@@ -1,0 +1,32 @@
+This list decides how the item can be used. Each when adds a new use for the item. If this list is not used, the item won't be used in any case. 
+Useful if want to make a sword or tool that won't have special abilities.
+Whens:
+* interact :> When a player interacts with the item (Right of left click it)
+* consume  :> When a player eat the item (Food) or drinks it (Potions)
+* splash :> When a splash potion hit the ground (Affects all players affected by the potion)
+* lingering :> When a lingering potion hit the ground
+* dispense :> When a dispenser tries to dispense the item (This does override "arrow")
+* arrow :> When a shot arrow hit something
+* attackself :> When a player attacks something with the item (Applied to who attacked)
+* attackother :> When a player attacks another player with the item (Applied to who have been attacked)
+* drop :> When a player drops it
+* dropOnGround :> When a player drops it and hit the ground
+* blockInteract :> When a player interacts with a custom block
+* blockStep :> When a player steps onto a custom block
+* blockDestroy :> When a player destroys a custom block
+
+Example: 
+<pre><code>when:
+- interact
+- consume
+- splash
+- lingering
+- dispense
+- arrow
+- attackself
+- attackother
+- drop
+- dropOnGround
+- blockInteract
+- blockStep
+- blockDestroy</code></pre>
