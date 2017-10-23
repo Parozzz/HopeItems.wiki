@@ -27,7 +27,6 @@ Sometimes, lists can be composed by two type of lines
   - attribute: type:armor_toughness,value:0~30
   - attribute: type:knockback_resistance,value:0~1
   - attribute: type:movement_speed,value:0~1024
-  - attribute: type:attack_damage,value:0~2048</code></pre>
-Some of this lines are composed the same as the descripted before, some others does not have composed values.
-<pre><code>ride: spider</code></pre>
-This line does not have any arguments, it only has the value for the main header.
+  - attribute: type:attack_damage,value:0~2048
+</code></pre>Some of this lines are composed the same as the descripted before, some others does not have composed values.
+<pre><code>ride: spider</code></pre> This line does not have any arguments, it only has the value for the main header.
