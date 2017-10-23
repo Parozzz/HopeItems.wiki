@@ -1,0 +1,35 @@
+Conditions will decide when the item can be used. There are several key characters that can be used here. 
+* "~" :> This character means "between"
+* ">" :> This character means "greater than"
+* "<" :> This character means "lower than"
+
+Conditions are divided into two groups: Player and Location. First will regulate all conditions related to the player state, the second everything related to the location involved. Each condition has its own "fail" message that will be sent if it's not met.
+
+*player conditions:*
+* permission :> Check if the player has a specific condition
+* "gamemode ":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html :> Check if the player has a specific gamemode
+* sneaking :> Checks if the player is sneaking
+* food :> Checks the food level of the player
+* exp :> Checks the exp amount of the player
+* level :> Checks the exp level of the player
+* money :> Checks the money of the player
+
+*location conditions:*
+* world :> Checks the name of the world
+* ylevel :> Checks the y level
+* worldguard :> Checks for the worldguard region
+
+Example:
+<pre><code>Condition:
+location:
+  - world: value:world,message:&cYou need to use it in the normal world
+  - ylevel: value:10~255,message:&cYou must be above to y 10 to use
+  - worldguard: value:spawn,message:&cGo to the spawn to use it
+player:
+  - permission: value:hopeitems.explodingdiamond.use,message:&cNo permission to use it
+  - gamemode: value:creative,message:&cYou need to use creative mode
+  - sneaking: value:true,message:&cSneak next time!
+  - food: value:<10,message:&cFood level is not right
+  - exp: value:>250,message:&cWrong exp level
+  - level: value:>10,message:&cWrong level
+  - money: value:>2000,message:&cWrong money range
