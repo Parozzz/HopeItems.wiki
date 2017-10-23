@@ -1,0 +1,79 @@
+You can create and customize almost all kind of item. Some items have special flags which add more options for customization.
+
+*Common flags:*
+- "id":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html :> This flag changes the type of item.
+- data :> This flag changes the durability of the item QB
+- name :> This flag changes the name of the item.
+- lore :> This list changes the lore of the item.
+- unbreakable :> This flag adds the unbreakable tag to the item. MC1.9+
+- "flag":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html:> This list adds item flags to the item.
+- enchant :> This list adds enchantments with their level to the item. ["Enchantment":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html: Level]
+- attribute :> This list adds NBT attributes to the item [AttributeName ; Slot ; Value]
+- tags :> This list add some NBT Tags to the main item tag
+
+*Monster Eggs:*
+- "data":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html :> This flag change the spawned type of the egg.
+
+*Potions / Splash Potion / Lingering Potion / Tipped Arrows:*
+- effect :> This list add custom potion effects to the potion  ["PotionType":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html:Duration:Level]
+- color :> This value change the color of the potion. Only MC1.11+
+
+*1.8 Potions:*
+- "type":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html :> The type of the potion *THIS IS NEEDED FOR CREATING 1.8 POTIONS*
+
+Example:
+*Basic Item*
+<pre><code>id: diamond
+name: "&cExploding &fDiamond"
+lore:
+  - "&7Throw it to create an explosion"
+amount: 1
+unbreakable: true
+flag:
+  - hide_unbreakable
+  - hide_enchants
+enchant:
+  - arrow_fire: 1
+  - durability: 1
+Attribute:
+  #From 1.8
+  - attack_damage: value:1,slot:mainhand,operation:0
+  - knockback_resistance: value:1,slot:mainhand,operation:0
+  - movement_speed: value:1,slot:mainhand,operation:0
+  - max_health: value:1,slot:mainhand,operation:0
+  #From 1.9
+  - armor: value:1,slot:mainhand,operation:0
+  - attack_speed: value:1,slot:mainhand,operation:0
+  - luck: value:1,slot:mainhand,operation:0
+  #From 1.11
+  - armor_toughtness: value:1,slot:mainhand,operation:0
+Tags:
+  - customTag: "CoolTag"
+</code></pre>
+
+*Monster egg* (Support all versions)
+<pre><code>id: monster_egg
+data: creeper
+name: "&2Cegg"
+</code></pre>
+
+*MC 1.9+ Potion*
+<pre><code>id: potion
+color: aqua
+effect:
+  - heal:3:0
+  - health_boost:100:1
+name: "&dHealth Booster &7Potion"
+lore:
+  - "&7Gives you some extra hearts"</code></pre>
+
+*MC 1.8 Potion*
+<pre><code>*MC 1.9+ Potion*
+<pre><code>id: potion
+type: water
+effect:
+  - heal:3:0
+  - health_boost:100:1
+name: "&dHealth Booster &7Potion"
+lore:
+  - "&7Gives you some extra hearts"</code></pre></code></pre>
