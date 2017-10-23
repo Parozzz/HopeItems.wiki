@@ -21,15 +21,15 @@ Conditions are divided into two groups: Player and Location. First will regulate
 
 Example:
 <pre><code>Condition:
-location:
-  - world: value:world,message:&cYou need to use it in the normal world
-  - ylevel: value:10~255,message:&cYou must be above to y 10 to use
-  - worldguard: value:spawn,message:&cGo to the spawn to use it
-player:
-  - permission: value:hopeitems.explodingdiamond.use,message:&cNo permission to use it
-  - gamemode: value:creative,message:&cYou need to use creative mode
-  - sneaking: value:true,message:&cSneak next time!
-  - food: value:<10,message:&cFood level is not right
-  - exp: value:>250,message:&cWrong exp level
-  - level: value:>10,message:&cWrong level
-  - money: value:>2000,message:&cWrong money range
+  location:
+    - world: value:world,message:&cYou need to use it in the normal world
+    - ylevel: value:10~255,message:&cYou must be above to y 10 to use
+    - worldguard: value:spawn,message:&cGo to the spawn to use it
+  player:
+    - permission: value:hopeitems.explodingdiamond.use,message:&cNo permission to use it
+    - gamemode: value:creative,message:&cYou need to use creative mode
+    - sneaking: value:true,message:&cSneak next time!
+    - food: value:<10,message:&cFood level is not right
+    - exp: value:>250,message:&cWrong exp level
+    - level: value:>10,message:&cWrong level
+    - money: value:>2000,message:&cWrong money range
