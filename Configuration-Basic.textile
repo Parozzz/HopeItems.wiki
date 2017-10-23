@@ -1,0 +1,18 @@
+When comes to configurations, this plugin mainly uses list.
+<pre><code>Attribute:
+  #From 1.8
+  - attack_damage: value:1,slot:mainhand,operation:0
+  - knockback_resistance: value:1,slot:mainhand,operation:0
+  - movement_speed: value:1,slot:mainhand,operation:0
+  - max_health: value:1,slot:mainhand,operation:0
+  #From 1.9
+  - armor: value:1,slot:mainhand,operation:0
+  - attack_speed: value:1,slot:mainhand,operation:0
+  - luck: value:1,slot:mainhand,operation:0
+  #From 1.11
+  - armor_toughtness: value:1,slot:mainhand,operation:0</code></pre>
+
+<pre><code> attack_damage: value:1,slot:mainhand,operation:0</code></pre>
+Let's take this line for examinating it. 
+The first value is what generally define this line ("attack_damage"). 
+The part after the double points are the arguments, split by a "," (value:1, slot:mainhand and operation:0). Each argument is divided into two parts, the first is the header and will explain what this argument does, the second one is the value associated with the header
