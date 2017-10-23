@@ -1,0 +1,51 @@
+You can add a custom explosive to spawn on item use.
+
+*Values:*
+* type :> This value defines which type of explosive will be. Types: 
+* option :> This list adds some options to the explosive
+* modifierRange :> This value changes the range of all modifier
+* modifier :> This list add some modifier to the explosion
+
+*Types:* 
+* Creeper
+* Tnt 
+* Fireball
+
+*Options:*
+* health :> Set the health (Only for creeperS)
+* friendly :> The explosive won't target players (Only for creepers)
+* charged :> The creeper spawn charged (Only for creepers)
+* name :> Set the name of the explosive
+* power :> Change the power of the explosion
+* fire :> Should the explosion generate fire?
+* blockdamage :> Should the explosion destroy blocks?
+
+*Modifiers:*
+* ender :> Teleport all players and mobs to the explosion location dealing some damage (Can be randomized)
+* stacker :> Create a pillar of selected type for a selected height
+* potion :> Add a potion to all players and mobs in range
+* fire :> Set all players and mobs in range on fire
+* transmutation :> Transform all blocks type from a list into another block type in range (This will require a explicit range, not equals to others)
+* spawn :> Spawns some mob. Mobs can have a lifetime, which will be removed after the timer (lifetime) is over
+* thunder :> Strike a lightning to all players and mobs nearby (Damage can be disabled)
+
+Example:
+<pre><code>Explosive:
+type: creeper #or TNT/Fireball
+option:
+  - health: 100 #Does really works only on creepers
+  - friendly: true
+  - charged: true #Works only for creepers
+  - name: "&4Cool &fCreeper"
+  - power: 4
+  - fire: true
+  - blockdamage: true
+modifierRange: 10
+modifier:
+  - ender: damage:1.5~3.5
+  - stacker: type:sand,height:4
+  - potion: type:poison,duration:30,level:1
+  - fire: duration:10
+  - transmutation: from:water;stationary_water,to:air,range:4
+  - spawn: type:wither,quantity:1,lifetime:30 #Set lifetime to -1 to remove it
+  - thunder: damage:true</code></pre>
