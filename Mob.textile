@@ -1,0 +1,15 @@
+You can spawn a custom mob from the item. *This is not a custom mob plugin, so mobs can be only spawned by the items and they will lose all their abilities on server restart.*
+
+Flags: 
+* "type":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html :> This changes the type of the mob
+* option :> This list decides which options will be applied to the mob
+* Armor :> This section decides which armor the mob will have. Items are fully configurable (Check ItemCreation for help)
+* Ability :> This section decides which abilities the mob will have.
+* Drop :> Thi section decides which drops the mob will have. Support chances.
+
+*Options:*
+* name :> Change the name of the mob
+* ride :> Should another mob ride it?
+* potion :> Add a potion effect to the mob
+* health :> Set the health of the mob
+* "attribute":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html :> Change an attribute of the mob (Only for MC 1.9+) ("value" can be randomized)
