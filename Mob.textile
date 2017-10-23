@@ -13,3 +13,110 @@ Flags:
 * potion :> Add a potion effect to the mob
 * health :> Set the health of the mob
 * "attribute":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html :> Change an attribute of the mob (Only for MC 1.9+) ("value" can be randomized)
+
+Example:
+<pre><code>Mob:
+  type: zombie
+  option:
+    - name: "&2Zombie &bFresh"
+    - ride: spider
+    - potion: type:jump,duration:300,level:2
+    - health: 0~1024
+    - attribute: type:armor,value:0~30
+    - attribute: type:armor_toughness,value:0~30
+    - attribute: type:knockback_resistance,value:0~1
+    - attribute: type:movement_speed,value:0~1024
+    - attribute: type:attack_damage,value:0~2048
+  Armor:
+    head:
+      id: diamond_helmet
+      enchant:
+        - protection_environmental: 4
+        - durability: 3
+      chance: 13
+    chest:
+      id: diamond_chestplate
+      enchant:
+        - protection_environmental: 4
+        - durability: 3
+      chance: 13
+    legs:
+      id: diamond_leggings
+      enchant:
+        - protection_environmental: 4
+        - durability: 3
+      chance: 13
+    feet:
+      id: diamond_boots
+      enchant:
+        - protection_environmental: 4
+        - durability: 3
+      chance: 13
+    hand:
+      id: diamond_sword
+      enchant:
+        - damage_all: 4 
+        - durability: 3
+      chance: 13
+    #off_hand:  #Only 1.9+
+  Ability:
+    chance: 50
+    resistArrow: true
+    direct:
+      - potion: type:poison,duration:10,level:1,chance:65
+      - fire: duration:5,chance:55
+      - spawn: type:zombie,quantity:2,chance:15
+      - sniper: damage:0.2~0.4,quantity:4,delay:15,chance:65
+      - ender: damage:0.7~1.3,chance:25
+      - shield: duration:3,chance:65
+    passive:
+      - potion: type:poison,duration:10,level:1,chance:65
+      - fire: duration:5,chance:55
+      - spawn: type:zombie,quantity:2,chance:15
+      - sniper: damage:0.2~0.4,quantity:4,delay:15,chance:65
+      - ender: damage:0.7~1.3,chance:25
+      - shield: duration:3,chance:65
+  Drop:
+    Epic:
+      type: chest 
+      chestInfo: duration:30,id:diamond,name:&dEpic &fLoot
+      chance: 30
+      command:
+        - broadcast {player} has won a &dEpic &fLoot
+      customItems:
+        - customPotion
+      Items:
+        1:
+          id: diamond
+          amount: 4
+        2:
+          id: emerald
+          amount: 2
+    Rare:
+      chance: 60
+      type: chest 
+      chestInfo: duration:30,id:gold_ingot,name:&2Rare &fLoot
+      command:
+        - broadcast {player} has won a &2Rare &fLoot
+      customItems:
+        - mobEgg
+      Items:
+        1:
+          id: gold_ingot
+          amount: 2
+        2:
+          id: iron_ingot
+          amount: 4
+    Normal:
+      chance: 120
+      type: chest 
+      chestInfo: duration:30 id:coal name:&7Normal &fLoot
+      command:
+        - broadcast {player} has won a &7Normal &fLoot
+      Items:
+        1:
+          id: coal
+          amount: 2
+        2:
+          id: iron_ingot
+          amount: 4</code></pre>
