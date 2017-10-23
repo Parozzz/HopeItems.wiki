@@ -24,7 +24,7 @@ You can add a custom explosive to spawn on item use.
 * ender :> Teleport all players and mobs to the explosion location dealing some damage (Can be randomized)
 * stacker :> Create a pillar of selected type for a selected height
 * potion :> Add a potion to all players and mobs in range
-* fire :> Set all players and mobs in range on fire
+* fire :> Set all players and mobs in range on fire (Can be randomized)
 * transmutation :> Transform all blocks type from a list into another block type in range (This will require a explicit range, not equals to others)
 * spawn :> Spawns some mob. Mobs can have a lifetime, which will be removed after the timer (lifetime) is over
 * thunder :> Strike a lightning to all players and mobs nearby (Damage can be disabled)
@@ -45,7 +45,7 @@ modifier:
   - ender: damage:1.5~3.5
   - stacker: type:sand,height:4
   - potion: type:poison,duration:30,level:1
-  - fire: duration:10
+  - fire: duration:10~15
   - transmutation: from:water;stationary_water,to:air,range:4
   - spawn: type:wither,quantity:1,lifetime:30 #Set lifetime to -1 to remove it
   - thunder: damage:true</code></pre>
