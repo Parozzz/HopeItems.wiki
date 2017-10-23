@@ -14,5 +14,20 @@ When comes to configurations, this plugin mainly uses list.
 
 <pre><code> attack_damage: value:1,slot:mainhand,operation:0</code></pre>
 Let's take this line for examinating it. 
-The first value is what generally define this line ("attack_damage"). 
-The part after the double points are the arguments, split by a "," (value:1, slot:mainhand and operation:0). Each argument is divided into two parts, the first is the header and will explain what this argument does, the second one is the value associated with the header
+The first value is what generally define this line, the main header ("attack_damage"). 
+The part after the double points are the arguments, split by a "," (value:1, slot:mainhand and operation:0). Each argument is divided into two parts, the first is the header and will explain what this argument does, the second one is the value associated with the header.
+
+Sometimes, lists can be composed by two type of lines
+<pre><code>option:
+  - name: "&2Zombie &bFresh"
+  - ride: spider
+  - potion: type:jump,duration:300,level:2
+  - health: 0~1024
+  - attribute: type:armor,value:0~30
+  - attribute: type:armor_toughness,value:0~30
+  - attribute: type:knockback_resistance,value:0~1
+  - attribute: type:movement_speed,value:0~1024
+  - attribute: type:attack_damage,value:0~2048</code></pre>
+Some of this lines are composed the same as the descripted before, some others does not have composed values.
+<pre><code>ride: spider</code></pre>
+This line does not have any arguments, it only has the value for the main header.
