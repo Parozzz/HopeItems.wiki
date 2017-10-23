@@ -21,7 +21,8 @@ You can create and customize almost all kind of item. Some items have special fl
 *1.8 Potions:*
 - "type":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html :> The type of the potion *THIS IS NEEDED FOR CREATING 1.8 POTIONS*
 
-Example:
+Examples:
+
 *Basic Item*
 <pre><code>id: diamond
 name: "&cExploding &fDiamond"
