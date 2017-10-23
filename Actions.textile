@@ -1,0 +1,77 @@
+The same as conditions, actions are divided into three parts: actions that will alter the player (player), actions that will display effects only to the player (playerEffect) and actions that will be seen by everyone in the world (worldEffect). Player related actions must have a when that includes a player to do an action. If the item is dispensed by a dispenser, only world actions will be executed.
+
+*player actions:*
+* addFood / setFood :> Add/Set food (Randomizable)
+* addSaturation /setSaturation :> Add/Set saturation (Randomizable)
+* setHealth / addHealth :> Add/Set health (Randomizable)
+* setExp / giveExp :> Add/Set exp (Randomizable)
+* setLevel / giveLevel :> Add/Set exp level (Randomizable)
+* setFly :> Set if the player can fly
+* setFire :> Set fire ticks of the player (Randomizable) (-1 to remove fire)
+* addPotion :> Add a potion effect to the player
+* "removePotion":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html :> Remove a potion effect from the player (Or use "all" for removing them all)
+* money :> Add/Remove money from the player (Use + / - to add / remove)
+* "setGamemode":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html :> Set the gamemode of the player
+* teleport :> Teleport the player to the selected coordinates
+* playerCommand :> Execute a command as the player (All placeholders valid)
+* consoleCommand :> Execute a command as the console (All placeholders valid)
+* opcommand :> Execute a command as op (All placeholders valid)
+* title :> Send a title and a subtitle to the player (All placeholders valid)
+* actionbar :> Send an actionBar to the player (All placeholders valid)
+* message :> Send a chat message to the player (All placeholders valid)
+* chat :> Make the player send a chat message (All placeholders valid)
+
+*player effect actions:*
+* sound :> Play a sound "1.9 Sound":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html "1.8 Sound":http://docs.codelanx.com/Bukkit/1.8/org/bukkit/Sound.html
+* particle :> Spawn a particle that can be seen only by the player
+* teleport :> Teleport the player to the involved location
+
+*world effect actions:*
+* message :> Send a chat message to the whole world (Location placeholders valid)
+* actionbar :> Send an actionBar to the whole world (Location placeholders valid)
+* title :> Send a title and/or a subtitle to the whole world (Location placeholders valid)
+* thunder :> Spawn a thunder. Should it deal damage?
+* particle :> Spawn a particle that can be seen only by everyone
+* explosion :> Create an explosion
+* command :> Execute a command as the console (Location placeholders valid)
+
+Example:
+<pre><code>Action:
+  player:
+    - addFood: 1~10
+    - setFood: 1~10
+    - addSaturation: 1.5~2.5
+    - setSaturation: 1.5~2.5
+    - setHealth: 5~10
+    - giveHealth: 5~10
+    - giveExp: 50~100
+    - setExp: 50~100
+    - addLevel: 1~5
+    - setLevel: 1~5
+    - setFly: true
+    - setFire: -1
+    - addPotion: type:jump,duration:300,level:2
+    - removePotion: jump #all
+    - money: 100
+    # - money: -200
+    - setGamemode: survival
+    - teleport: world:world,x:0,y:20,z:0
+    - playercommand: tell &cI'm cool
+    - consolecommand: warp spawn {player}
+    - opcommand: broadcast &cBroadcasting by {player}!
+    - title: title:&6Cool &fTitle,subtitle:&6Cool &fSubTitle,in:10,stay:50,out:10
+    - actionbar: "&fThis is an &6ActionBar!"
+    - message: "&fThis is a &6chat &fmessage!"
+    - chat: "&fYou all can find me in {world} at {x} {y} {z}!"
+  playerEffect:
+    #- sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
+    - particle: name:spell_mob,effect:static,quantity:100
+    - teleport: true
+  worldEffect:
+    - message: "&fThis message will be displayed in &6{world}"
+    - actionbar: "&fThis actionbar will be displayed in &6{world}"
+    - title: title:&fThis title will be displayed,subtitle:&fin {world},in:10,stay:50,out:10
+    - thunder: true
+    - particle: name:spell_mob,effect:explosion,quantity:100
+    - explosion: power:5,fire:true,damage:true
+    - command: spawnmob pig {world} {x} {y} {z}</code></pre>
