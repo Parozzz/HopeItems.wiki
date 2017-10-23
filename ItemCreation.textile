@@ -84,3 +84,8 @@ effect:
 name: "&dHealth Booster &7Potion"
 lore:
   - "&7Gives you some extra hearts"</code></pre></code></pre>
+
+*Custom Skinned Player Skull*
+<pre><code>id: skull_item
+data: 3
+url: "http://textures.minecraft.net/texture/9bca9f83ed01db77ffef311bb18bc232cb629d455c544ccb4c45579d0f3"</code></pre>
