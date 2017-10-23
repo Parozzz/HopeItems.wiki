@@ -14,6 +14,29 @@ Flags:
 * health :> Set the health of the mob
 * "attribute":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html :> Change an attribute of the mob (Only for MC 1.9+) ("value" can be randomized)
 
+*Armor:*
+This part is composed of different sections, each one going to be the item in the selected slot. The name of each section will be the "slot":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html used. "Item Tutorial":https://github.com/Parozzz/HopeItems/wiki/Configuration-Basic. You can add the "chance" header for changing the drop chance of the item.
+
+*Ability:* 
+In this part you can select the ability the mob will have. They do have a global trigger change and every ability has its own trigger change (For a better configuration).
+There two ways for the ability to trigger: The mob attacks a player (direct) or a player attacks the mob (passive).
+Ability Lists:
+* potion :> Add a potion effect to the player
+* fire :> Set the player on fire
+* spawn :> Spawn some mobs
+* sniper :> Shoots some arrows at the player ("damage" header can be randomized)
+* ender :> Teleport to the player dealing some damage ("damage" can be randomized)
+* shield :> Generates a shield which will make the mob invulnerable
+
+*Drops:*
+Each mob can have its own custom drops. For the drops to be given, the mob must have been killed by a player. Console commands can be also executed. The section called "Items" will have different items in it to be given, or you can just add values to "customItems" to pick the item configured in the items.yml file. Finally, a weighted chance system will generate the loot. 
+There is three way the drop can be given:
+* chest :> The mob will spawn a chest where he died, with an expiration time. After that time, the previous block will be restored. On top of the chest, an hologram and an item will appear (Configurable) marking the chest.
+* drop :> Items will be dropped together with the normal mob drop
+* inventory :> Items will be directly given to the killer  inventory
+
+
+
 Example:
 <pre><code>Mob:
   type: zombie
