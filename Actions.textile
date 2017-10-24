@@ -74,3 +74,65 @@ Example:
     - particle: name:spell_mob,effect:explosion,quantity:100
     - explosion: power:5,fire:true,damage:true
     - command: spawnmob pig {world} {x} {y} {z}</code></pre>
+
+*Particle Configuration:*
+* name :> The name of the particle
+* effect :> The effect of the particle
+* quantity :> This values indicate how many particles should be spawned in, or the range of the circle in case of effect "sphere"
+
+*Particle names:*
+* BARRIER, //From 1.8
+* EXPLOSION_HUGE, 
+* EXPLOSION_LARGE,
+* EXPOSION_NORMAL,
+* BLOCK_CRACK,  
+* BLOCK_DUST, 
+* CLOUD,
+* CRIT,
+* CRIT_MAGIC,
+* ENCHANTMENT_TABLE,
+* PORTAL,
+* FLAME,
+* FIREWORKS_SPARK,
+* FOOTSTEP,
+* VILLAGER_HAPPY,
+* VILLAGER_ANGRY,
+* HEART,
+* ITEM_CRACK,
+* ITEM_TAKE,
+* SPELL_MOB_AMBIENT, 
+* SPELL_MOB,
+* SPELL_INSTANT,
+* SPELL_WITCH,
+* SPELL, 
+* SMOKE_LARGE,
+* LAVA,
+* DRIP_LAVA,
+* MOB_APPEARANCE,
+* NOTE,
+* REDSTONE,
+* SLIME,
+* SMOKE_NORMAL,
+* SNOW_SHOVEL,
+* SNOWBALL,
+* SUSPENDED,
+* TOWN_AURA,
+* SUSPENDED_DEPTH, 
+* WATER_BUBBLE,
+* WATER_SPLASH, 
+* DRIP_WATER, 
+* WATER_DROP, 
+* WATER_WAKE,
+* DAMAGE_INDICATOR, //From 1.9
+* DRAGON_BREATH,
+* END_ROD,
+* SWEEP_ATTACK,
+* FALLING_DUST, //From 1.10
+* SPIT, //From 1.11
+* TOTEM;
+
+*Particle effect:*
+* cloud :> This effect creates a cloud of the selected particle
+* explosion :> This effect creates an explosion of the selected particle
+* sphere :> This effect creates a sphere of the selected particle (quantity is used for the range of the sphere)
+* static :> This effect creates some static particles
