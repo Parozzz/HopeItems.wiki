@@ -14,8 +14,8 @@ When comes to configurations, this plugin mainly uses list.
 
 <pre><code> attack_damage: value:1,slot:mainhand,operation:0</code></pre>
 Let's take this line for examinating it. 
-The first value is what generally define this line, the main header ("attack_damage"). 
-The part after the double points are the arguments, split by a "," (value:1, slot:mainhand and operation:0). You can use spaces only if you need to use a sentence, like in a name or message. Each argument is divided into two parts, the first is the header and will explain what this argument does, the second one is the value associated with the header.
+The first value is what generally define this line, the header ("attack_damage"). 
+The part after the double points are the arguments, split by a "," (value:1, slot:mainhand and operation:0). You can use spaces only if you need to use a sentence, like in a name or message. Each flag is divided into two parts, the first is the name, the second one is the value associated.
 
 Sometimes, lists can be composed by two type of lines
 <pre><code>option:
@@ -29,7 +29,7 @@ Sometimes, lists can be composed by two type of lines
   - attribute: type:movement_speed,value:0~1024
   - attribute: type:attack_damage,value:0~2048
 </code></pre>Some of this lines are composed the same as the descripted before, some others does not have composed values.
-If the line does not have any arguments, the value will be applied to the main header, as for the example below.
+If the line does not have any arguments, the value will be directly applied to the header, as for the example below.
 <pre><code>ride: spider</code></pre>
 
 Some values can be randomized. When this is possible, you will find a note on such value. If you want a randomized value, you can use the character "~". In this cases, you can also use a non-randomized value, just remove the "~". For example:
