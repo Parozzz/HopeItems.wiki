@@ -1,6 +1,8 @@
 *USING THE SHOP FEATURE REQUIRES VAULT AND AN ECONOMY PROVIDER (e.g. Essentials) TO BE INSTALLED.* The shop is only inventory based and is fully customizable. A GUI can contain different items everyone with its own function.
 
-*functions: *
+**Functions:**
+
+***
 none :> Just a decorative item
 
 buy: Allows the player who clicks it to actually buy the item (If has enough money)
@@ -10,6 +12,8 @@ buy: Allows the player who clicks it to actually buy the item (If has enough mon
 sell: Allows the player who clicks it to sell all the items equals to the one selected
 * money - How much the item be sold for
 * item - The name of the item from the items.yml config.
+
+***
 
 Example:
 <pre><code>Page1:
