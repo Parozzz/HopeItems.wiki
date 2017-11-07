@@ -1,0 +1,67 @@
+*USING THE SHOP FEATURE REQUIRES VAULT AND AN ECONOMY PROVIDER (e.g. Essentials) TO BE INSTALLED.* The shop is only inventory based and is fully customizable. A GUI can contain different items everyone with its own function.
+
+*functions: *
+none :> Just a decorative item
+
+buy: Allows the player who clicks it to actually buy the item (If has enough money)
+* money - How much the item should cost
+* item - The name of the item from the items.yml config.
+
+sell: Allows the player who clicks it to sell all the items equals to the one selected
+* money - How much the item be sold for
+* item - The name of the item from the items.yml config.
+
+Example:
+<pre><code>Page1:
+  rows: 1
+  title: "&bBuy &2Ceggs"
+  Items:
+    0,1,2,3:
+      id: STAINED_GLASS_PANE
+      data: 15
+      function: none
+    4:
+      id: monster_egg
+      data: creeper
+      name: "&2Cegg"
+      lore:
+        - "&7Cost: &b&l100K"
+      function: buy
+      money: 100000
+      item: mobEgg
+    5,6,7:
+      id: STAINED_GLASS_PANE
+      data: 13
+      function: none
+    8:
+      id: arrow
+      name: "&7To Page2"
+      function: shop
+      shop: Page2
+Page2:
+  rows: 1
+  title: "&bSell &2Cegg"
+  Items:
+    0,1,2,3:
+      id: STAINED_GLASS_PANE
+      data: 15
+      function: none
+    4:
+      id: monster_egg
+      data: creeper
+      name: "&2Cegg"
+      lore:
+        - "&7Selling for: &b&l30K"
+      function: sell
+      money: 100000
+      item: mobEgg
+    5,6,7:
+      id: STAINED_GLASS_PANE
+      data: 13
+      function: none
+    8:
+      id: arrow
+      name: "&7To Page2"
+      function: shop
+      shop: Page2
+</code></pre>
