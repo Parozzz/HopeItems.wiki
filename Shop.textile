@@ -17,10 +17,10 @@ sell: Allows the player who clicks it to sell all the items equals to the one se
 
 Example:
 <pre><code>Page1:
-  rows: 1
-  title: "&bBuy &2Ceggs"
+  rows: 1 #How many rows should the inventory have?
+  title: "&bBuy &2Ceggs" #The inventory name
   Items:
-    0,1,2,3:
+    0,1,2,3: #The item slots
       id: STAINED_GLASS_PANE
       data: 15
       function: none
