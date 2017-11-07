@@ -38,8 +38,8 @@ In order: The first one (The value before :) is the Attribute Name. Can be choos
 * attack_damage(1.8+)
 * attack_speed(1.9+)
 * armor(1.9+)
-* armor_toughtness(1.11+)
 * luck(1.9+)
+* armor_toughtness(1.11+)
 
 *Flags:*
 * value: The value of this modifier
