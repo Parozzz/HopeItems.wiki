@@ -1,0 +1,16 @@
+Welcome to the HopeItems wiki!
+
+If you notice something of "this":https://hub.spigotmc.org/javadocs/spigot/ color, means it does have a useful link which generally has a list of options you can use.
+
+This plugin does use a Placeholder system. Everything involved with messages can have different placeholders based on location or on the player. Items can have them as well in name and lore, they will be parsed when the item is given.
+
+*player placeholders:*
+* {player} :> Player name
+* {playerkills} :> Player kills
+* {death} :> Player deaths
+
+*location placeholders:*
+* {x} :> Location x
+* {y} :> Location y
+* {z} :> Location z
+* {world} :> World name
