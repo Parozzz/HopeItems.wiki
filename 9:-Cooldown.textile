@@ -1,0 +1,11 @@
+Each item has its own cooldown separated from the others. 
+Cooldowns are permissions based, each permission has its own time (In seconds) and a default value, in case the player doesn't have any permission. There is also a configurable message to be sent when a player is on cooldown.
+
+Example:
+<pre><code>Cooldown:
+  default: 60 #Default time without any perms
+  message: "&cYou are on cooldown. &fWait &l&f{time} &fsecs" #Message on cooldown. Set to "" to disable
+  permissions: 
+    - explodingdiamond.vip.cooldown: 30 #permission: timeToWait
+    - explodingdiamond.vip+.cooldown: 10
+    - explodingdiamond.vip++.cooldown: 0</code></pre>
