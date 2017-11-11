@@ -1,4 +1,4 @@
-You can spawn a custom mob from the item. *This is not a custom mob plugin, so mobs can be only spawned by the items and they will lose all their abilities on server restart.*
+You can spawn a custom mob from the item. *Mobs now does save on restart!.*
 
 Flags: 
 * "type":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html :> This changes the type of the mob
