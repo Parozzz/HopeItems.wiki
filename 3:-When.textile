@@ -1,19 +1,20 @@
 This list decides how the item can be used. Each when adds a new use for the item. If this list is not used, the item won't be used in any case. 
 Useful if want to make a sword or tool that won't have special abilities.
 Whens:
-* interact :> When a player interacts with the item (Right of left click it)
-* consume  :> When a player eat the item (Food) or drinks it (Potions)
-* splash :> When a splash potion hit the ground (Affects all players affected by the potion)
-* lingering :> When a lingering potion hit the ground
-* dispense :> When a dispenser tries to dispense the item (This does override "arrow")
-* arrow :> When a shot arrow hit something
-* attackself :> When a player attacks something with the item (Applied to who attacked)
-* attackother :> When a player attacks another player with the item (Applied to who have been attacked)
-* drop :> When a player drops it
-* dropOnGround :> When a player drops it and hit the ground
-* blockInteract :> When a player interacts with a custom block
-* blockStep :> When a player steps onto a custom block
-* blockDestroy :> When a player destroys a custom block
+* interact: When a player interacts with the item (Right or left click it)
+* consume: When a player eat the item (Food) or drinks it (Potions)
+* splash: When a splash potion hit the ground (Affects all players affected by the potion)
+* lingering: When a lingering potion hit the ground
+* dispense: When a dispenser tries to dispense the item (This does override "arrow")
+* arrow: When a shot arrow hit something
+* snowball: When a snowball hit something
+* attackself: When a player attacks something with the item (Applied to who attacked)
+* attackother: When a player attacks another player with the item (Applied to who have been attacked)
+* drop: When a player drops it
+* dropOnGround: When a player drops it and hit the ground
+* blockInteract:  When a player interacts with a custom block
+* blockStep: When a player steps onto a custom block
+* blockDestroy: When a player destroys a custom block
 
 For a block to be saved as a custom block, the items must have one of the three when related (blockInteract, blockStep or blockDestroy)
 
@@ -25,6 +26,7 @@ Example:
 - lingering
 - dispense
 - arrow
+- snowball
 - attackself
 - attackother
 - drop
