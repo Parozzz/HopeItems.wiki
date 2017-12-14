@@ -1,0 +1,16 @@
+Since the V2_3.0 update, each item has its own file displaced in the items folder inside the plugin folder. The file name will choose the id associated with the item, which will be used to get or give the item.
+(If you don't know how to create a .yml file, just create a .txt file and renamed it "itemCustom.yml". If you are not able to modify file extension, change it in the window configuration).
+In this file, you'll need to setup correctly the item, you are able to both add a crafting recipe, a cooldown and/or a per-when set of actions. Here an example of setting up a custom armor that gives potion when added and removes it when removed.
+<pre><code>Item:
+  id: diamond_helmet
+  name: "&2&lJump &fHelmet"
+  lore:
+    - "&7Equip it for get a permanent jump boost"
+armorequip: #This is the when. You can compress more than one when at the item by splitting them with a ","
+  Action:
+    player:
+      - addPotion: type:jump,duration:1000000,level:1
+armorunequip:
+  Action:
+    player:
+      - removePotion: jump</code></pre>
