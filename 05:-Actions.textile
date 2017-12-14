@@ -1,4 +1,4 @@
-The same as conditions, actions are divided into three parts: actions that will alter the player (player), actions that will display effects only to the player (playerEffect) and actions that will be seen by everyone in the world (worldEffect). Player related actions must have a when that includes a player to do an action. If the item is dispensed by a dispenser, only world actions will be executed.
+The same as conditions, actions are divided into three parts: actions that will alter the player (player), actions that will display effects only to the player (playerEffect) and actions that will be seen by everyone in the world (worldEffect). Player related actions must have a when that includes a player to do an action. If the item is dispensed by a dispenser, only world actions will be executed. *From V2_3.0, you are able to have multiple actions of the same type*
 
 *player actions:*
 * addFood / setFood :> Add/Set food (Randomizable)
