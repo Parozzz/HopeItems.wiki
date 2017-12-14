@@ -3,7 +3,9 @@ Conditions will decide when the item can be used. There are several key characte
 * ">" :> This character means "greater than"
 * "<" :> This character means "lower than"
 
-Conditions are divided into two groups: Player and Location. First will regulate all conditions related to the player state, the second everything related to the location involved. Each condition has its own "fail" message that will be sent if it's not met.
+Conditions are divided into two groups: Player and Location. First will regulate all conditions related to the player state, the second everything related to the location involved. Each condition has its own "fail" message that will be sent if it's not met. The fail message can be removed by deleting it from the line in the config from 
+<pre><code>- world: value:world,message:&cYou need to use it in the normal world</code></pre> to
+<pre><code>- world: value:world</code></pre>. (Working only in V2_3.0)
 
 *player conditions:*
 * permission :> Check if the player has a specific condition
