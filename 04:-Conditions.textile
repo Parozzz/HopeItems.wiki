@@ -32,4 +32,4 @@ Example:
     - food: value:<10,message:&cFood level is not right
     - exp: value:>250,message:&cWrong exp level
     - level: value:>10,message:&cWrong level
-    - money: value:>2000,message:&cWrong money range
+    - money: value:>2000,message:&cWrong money range</code></pre>
