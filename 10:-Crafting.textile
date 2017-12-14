@@ -1,0 +1,44 @@
+A recipe can be added to every item. You can add a shapeless, shaped or a furnace recipe.
+
+*Common Values:*
+* type: This is the type of the recipe. Can be Shaped / Shapeless / Furnace
+
+*Shapeless Recipe:*
+* material: This list will define which item you will need to craft the item (The order is not important).
+<pre><code>material:
+  - diamond:0:3 #ItemName:itemData:itemAmount
+  - tnt:0:2</code></pre>
+
+*Shaped Recipe:*
+* shape: This is the shape of the item. Each letter will identify an item.
+<pre><code>shape:
+  - xax
+  - xxx
+  - aaa</code></pre>
+* material: This compound will have the item associated with a letter, which will define the crafting shape.
+<pre><code>material:
+  x: tnt:0 #itemName:itemData
+  a: diamond:0</code></pre>
+
+*Furnace Recipe:*
+* source: This will define which item must be smelted for the getting the custom result.
+<pre><code>source: diamond:0 #itemName,itemData</code></pre>
+
+*Examples of all three recipes:*
+<pre><code>Crafting:
+  type: shapeless
+  material:
+    - diamond:0:3
+    - tnt:0:2
+Crafting:
+  type: shaped
+  shape:
+    - xax
+    - xxx
+    - aaa
+  material:
+    x: tnt:0
+    a: diamond:0
+Crafting:
+  type: furnace
+  source: diamond:0</code></pre>
