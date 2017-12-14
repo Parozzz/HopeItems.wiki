@@ -1,4 +1,4 @@
-This list decides how the item can be used. Each when adds a new use for the item. If this list is not used, the item won't be used in any case. 
+This list decides how the item can be used. Each when adds a new use of the item. If this list is not used, the item won't be used in any case. 
 Useful if want to make a sword or tool that won't have special abilities.
 Whens:
 * interact: When a player interacts with the item (Right or left click it)
@@ -6,8 +6,10 @@ Whens:
 * splash: When a splash potion hit the ground (Affects all players affected by the potion)
 * lingering: When a lingering potion hit the ground
 * dispense: When a dispenser tries to dispense the item (This does override "arrow")
-* arrow: When a shot arrow hit something
+* project: When a projectile (Arrow, EnderPearl or Snowball) is launched. If hits another player, effects will be triggered on them.
 * snowball: When a snowball hit something
+* armorequip: When a piece of equipment is equipped. Works also with skulls and pumpkin.
+* armorunequip: When a piece of equipment is removed.
 * attackself: When a player attacks something with the item (Applied to who attacked)
 * attackother: When a player attacks another player with the item (Applied to who have been attacked)
 * drop: When a player drops it
