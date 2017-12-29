@@ -1,7 +1,7 @@
 There are some extra flag for controlling the item behavior.
 
 * enchantable: Allows removing the enchantability of the item. *This is item-wise, not when-wise*
-* chance: Allows adding a chance to happen for each when.
+* chance: Allows adding a chance to happen for each when. This is counted as a condition in the execute command, so removing the conditions there will remove the chance aswell.
 
 Example: 
 <pre><code>Item:
