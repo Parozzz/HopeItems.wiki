@@ -4,6 +4,7 @@ Whens:
 * interact: When a player interacts with the item (Right or left click it) *This will not work anymore from the V2_3.0 update*
 * leftinteract: When a player left click with the item
 * rightinteract: WHen a player right click with the item
+* mine: When a player mine a block with the item
 * consume: When a player eat the item (Food) or drinks it (Potions)
 * splash: When a splash potion hit the ground (Affects all players affected by the potion)
 * lingering: When a lingering potion hit the ground
