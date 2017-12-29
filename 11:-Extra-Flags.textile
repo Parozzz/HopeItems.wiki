@@ -1,0 +1,20 @@
+There are some extra flag for controlling the item behavior.
+
+* enchantable: Allows removing the enchantability of the item. *This is item-wise, not when-wise*
+* chance: Allows adding a chance to happen for each when.
+
+Example: 
+<pre><code>Item:
+  id: diamond_pickaxe
+  name: "&6Haste &7Pick"
+  lore:
+    - "&7Mine with it for gaining haste"
+
+enchantable: false
+    
+mine:
+  chance: 30.5
+  Action:
+    player:
+      - addPotion: type:fast_digging,duration:10,level:0
+</code></pre>
