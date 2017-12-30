@@ -22,3 +22,34 @@ Whens:
 * blockDestroy: When a player destroys a custom block
 
 For a block to be saved as a custom block, the items must have one of the three when related (blockInteract, blockStep or blockDestroy)
+
+<pre><code>
+Item:
+  id: diamond
+  name: "&cExploding &fDiamond"
+  lore:
+    - "&7Throw it to create an explosion"
+  amount: 1
+  unbreakable: true
+  flag:
+    - hide_unbreakable
+    - hide_enchants
+  enchant:
+    - arrow_fire: 1
+    - durability: 1
+      
+drop: #This is the when for this set of options. If you select ALL, effects will be triggered for every possible when. Otherwise, you can choose or multiple when splitted by a ","
+  removeOnUse: false
+  Action:
+    player:
+      - title: title:&cWatchout for the explosion!,in:10,stay:20,out:10
+      
+droponground:
+  removeOnUse: true
+  Action:
+    player:
+      - chat: "&fI made explode an &cExploding &fDiamond at &7{world} &fat &7{x} {y} {z}!"
+    worldEffect:
+      - thunder: false
+      - explosion: power:5,fire:true,damage:false
+</code></pre>
