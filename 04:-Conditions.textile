@@ -51,6 +51,7 @@ Example:
   tag:
     - customTag: "CoolTag"
     
+
 all: #This is the when for this set of options. If you select ALL, effects will be triggered for every possible when. Otherwise, you can choose or multiple when splitted by a ","
   removeOnUse: true
   Condition:
