@@ -36,44 +36,76 @@ The same as conditions, actions are divided into three parts: actions that will 
 * command :> Execute a command as the console (Location placeholders valid)
 
 Example:
-<pre><code>Action:
-  player:
-    - addFood: 1~10
-    - setFood: 1~10
-    - addSaturation: 1.5~2.5
-    - setSaturation: 1.5~2.5
-    - setHealth: 5~10
-    - giveHealth: 5~10
-    - giveExp: 50~100
-    - setExp: 50~100
-    - addLevel: 1~5
-    - setLevel: 1~5
-    - setFly: true
-    - setFire: -1
-    - addPotion: type:jump,duration:300,level:2
-    - removePotion: jump #all
-    - money: 100
-    - setGamemode: survival
-    - teleport: world:world,x:0,y:20,z:0
-    - playercommand: tell &cI'm cool
-    - consolecommand: warp spawn {player}
-    - opcommand: broadcast &cBroadcasting by {player}!
-    - title: title:&6Cool &fTitle,subtitle:&6Cool &fSubTitle,in:10,stay:50,out:10
-    - actionbar: "&fThis is an &6ActionBar!"
-    - message: "&fThis is a &6chat &fmessage!"
-    - chat: "&fYou all can find me in {world} at {x} {y} {z}!"
-  playerEffect:
-    - sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
-    - particle: name:spell_mob,effect:static,quantity:100
-    - teleport: true
-  worldEffect:
-    - message: "&fThis message will be displayed in &6{world}"
-    - actionbar: "&fThis actionbar will be displayed in &6{world}"
-    - title: title:&fThis title will be displayed,subtitle:&fin {world},in:10,stay:50,out:10
-    - thunder: true
-    - particle: name:spell_mob,effect:explosion,quantity:100
-    - explosion: power:5,fire:true,damage:true
-    - command: spawnmob pig {world} {x} {y} {z}</code></pre>
+<pre><code>Item:
+  id: seeds
+  name: "&6HopeItems &f&lExample &fItem"
+  lore:
+    - "&7This is an example item from &6HoepItems"
+    - "&7It contains every reward you can get from this plugin!"
+  amount: 1
+  unbreakable: true
+  flag:
+    - hide_unbreakable
+    - hide_enchants
+  enchant:
+    - arrow_fire: 1
+    - durability: 1
+  Attribute:
+    #From 1.8
+    - attack_damage: value:1,slot:mainhand,operation:0
+    - knockback_resistance: value:1,slot:mainhand,operation:0
+    - movement_speed: value:1,slot:mainhand,operation:0
+    - max_health: value:1,slot:mainhand,operation:0
+    #From 1.9
+    - armor: value:1,slot:mainhand,operation:0
+    - attack_speed: value:1,slot:mainhand,operation:0
+    - luck: value:1,slot:mainhand,operation:0
+    #From 1.11
+    - armor_toughtness: value:1,slot:mainhand,operation:0
+  tag:
+    - customTag: "CoolTag"
+
+all:
+  removeOnUse: true
+  Action:
+    player:
+      - addFood: 1~10
+      - setFood: 1~10
+      - addSaturation: 1.5~2.5
+      - setSaturation: 1.5~2.5
+      - setHealth: 5~10
+      - giveHealth: 5~10
+      - giveExp: 50~100
+      - setExp: 50~100
+      - addLevel: 1~5
+      - setLevel: 1~5
+      - setFly: true
+      - setFire: -1
+      - addPotion: type:jump,duration:300,level:2
+      - removePotion: jump #all
+      - money: 100
+      # - money: -200
+      - setGamemode: survival
+      - teleport: world:world,x:0,y:20,z:0
+      - playercommand: tell &cI'm cool
+      - consolecommand: warp spawn {player}
+      - opcommand: broadcast &cBroadcasting by {player}!
+      - title: title:&6Cool &fTitle,subtitle:&6Cool &fSubTitle,in:10,stay:50,out:10
+      - actionbar: "&fThis is an &6ActionBar!"
+      - message: "&fThis is a &6chat &fmessage!"
+      - chat: "&fYou all can find me in {world} at {x} {y} {z}!"
+    playerEffect:
+      #- sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
+      - particle: name:spell_mob,effect:static,quantity:100
+      - teleport: true
+    worldEffect:
+      - message: "&fThis message will be displayed in &6{world}"
+      - actionbar: "&fThis actionbar will be displayed in &6{world}"
+      - title: title:&fThis title will be displayed,subtitle:&fin {world},in:10,stay:50,out:10
+      - thunder: true
+      - particle: name:spell_mob,effect:explosion,quantity:100
+      - explosion: power:5,fire:true,damage:true
+      - command: spawnmob pig {world} {x} {y} {z}</code></pre>
 
 *Particle Configuration:*
 * name :> The name of the particle
