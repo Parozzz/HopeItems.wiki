@@ -58,27 +58,27 @@ all: #This is the when for this set of options. If you select ALL, effects will 
     location:
       - world: value:world,message:&cYou need to use it in the normal world
       - ylevel: value:10~255,message:&cYou must be above to y 10 to use
-        - ylevel: 25
-        - ylevel: >25
-        - ylevel: <25
+      - ylevel: 25
+      - ylevel: >25
+      - ylevel: <25
       - worldguard: value:spawn,message:&cGo to the spawn to use it
     player:
       - permission: value:exampleitem.use,message:&cNo permission to use it
       - gamemode: value:creative,message:&cThe item need to be used in creative mode
       - sneaking: value:true,message:&cSneak next time!
       - food: value:1~10,message:&cYou food bar is not in the right range! &f(1 to 10)
-        - food: value:10,message:&cFood level is not right
-        - food: value:>10,message:&cFood level is too high
-        - food: value:<10,message:&cFood level is too low
+      - food: value:10,message:&cFood level is not right
+      - food: value:>10,message:&cFood level is too high
+      - food: value:<10,message:&cFood level is too low
       - exp: value:100~250,message:&cYour exp level is not in the right range! &f(100 to 250)
-        - exp: 255
-        - exp: >255
-        - exp: <255
+      - exp: 255
+      - exp: >255
+      - exp: <255
       - level: value:1~10,message:&cYour level is not in the right range! &f(1 to 10)
-        - level: 5
-        - exp: >5
-        - exp: <5
+      - level: 5
+      - exp: >5
+      - exp: <5
       - money: value:100~2000,message:&cYour money balance is not in the right range! &f(1 to 10)
-        - money: 2000
-        - money: >1000
-        - money: <1000</code></pre>
+      - money: 2000
+      - money: >1000
+      - money: <1000</code></pre>
