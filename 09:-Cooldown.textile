@@ -2,10 +2,42 @@ Each item has its own cooldown separated from the others.
 Cooldowns are permissions based, each permission has its own time (In seconds) and a default value, in case the player doesn't have any permission. There is also a configurable message to be sent when a player is on cooldown.
 
 Example:
-<pre><code>Cooldown:
+<pre><code>Item:
+  id: seeds
+  name: "&6HopeItems &f&lExample &fItem"
+  lore:
+    - "&7This is an example item from &6HoepItems"
+    - "&7It contains every reward you can get from this plugin!"
+  amount: 1
+  unbreakable: true
+  flag:
+    - hide_unbreakable
+    - hide_enchants
+  enchant:
+    - arrow_fire: 1
+    - durability: 1
+  Attribute:
+    #From 1.8
+    - attack_damage: value:1,slot:mainhand,operation:0
+    - knockback_resistance: value:1,slot:mainhand,operation:0
+    - movement_speed: value:1,slot:mainhand,operation:0
+    - max_health: value:1,slot:mainhand,operation:0
+    #From 1.9
+    - armor: value:1,slot:mainhand,operation:0
+    - attack_speed: value:1,slot:mainhand,operation:0
+    - luck: value:1,slot:mainhand,operation:0
+    #From 1.11
+    - armor_toughtness: value:1,slot:mainhand,operation:0
+  tag:
+    - customTag: "CoolTag"
+
+Cooldown:
   default: 60 #Default time without any perms
-  message: "&cYou are on cooldown. &fWait &l&f{time} &fsecs" #Message on cooldown. Set to "" to disable
+  message: "&cYou are on cooldown. &fWait &l&f{time}" #Message on cooldown. Set to "" to disable
   permissions: 
-    - explodingdiamond.vip.cooldown: 30 #permission: timeToWait
-    - explodingdiamond.vip+.cooldown: 10
-    - explodingdiamond.vip++.cooldown: 0</code></pre>
+    - exampleitem.vip.cooldown: 30 #permission: timeToWait
+    - exampleitem.vip+.cooldown: 10
+    - exampleitem.vip++.cooldown: 0
+    
+all:
+  removeOnUse: true </code></pre>
