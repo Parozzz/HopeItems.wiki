@@ -30,22 +30,52 @@ You can add a custom explosive to spawn on item use.
 * thunder :> Strike a lightning to all players and mobs nearby (Damage can be disabled)
 
 Example:
-<pre><code>Explosive:
-type: creeper #or TNT/Fireball
-option:
-  - health: 100 #Does really works only on creepers
-  - friendly: true
-  - charged: true #Works only for creepers
-  - name: "&4Cool &fCreeper"
-  - power: 4
-  - fire: true
-  - blockdamage: true
-modifierRange: 10
-modifier:
-  - ender: damage:1.5~3.5
-  - stacker: type:sand,height:4
-  - potion: type:poison,duration:30,level:1
-  - fire: duration:10~15
-  - transmutation: from:water;stationary_water,to:air,range:4
-  - spawn: type:wither,quantity:1,lifetime:30 #Set lifetime to -1 to remove it
-  - thunder: damage:true</code></pre>
+<pre><code>Item:
+  id: seeds
+  name: "&6HopeItems &f&lExample &fItem"
+  lore:
+    - "&7This is an example item from &6HoepItems"
+    - "&7It contains every reward you can get from this plugin!"
+  amount: 1
+  unbreakable: true
+  flag:
+    - hide_unbreakable
+    - hide_enchants
+  enchant:
+    - arrow_fire: 1
+    - durability: 1
+  Attribute:
+    #From 1.8
+    - attack_damage: value:1,slot:mainhand,operation:0
+    - knockback_resistance: value:1,slot:mainhand,operation:0
+    - movement_speed: value:1,slot:mainhand,operation:0
+    - max_health: value:1,slot:mainhand,operation:0
+    #From 1.9
+    - armor: value:1,slot:mainhand,operation:0
+    - attack_speed: value:1,slot:mainhand,operation:0
+    - luck: value:1,slot:mainhand,operation:0
+    #From 1.11
+    - armor_toughtness: value:1,slot:mainhand,operation:0
+  tag:
+    - customTag: "CoolTag"
+all:
+  removeOnUse: true
+  Explosive:
+    type: creeper #or TNT/Fireball
+    option:
+      - health: 100 #Does really works only on creepers
+      - friendly: true
+      - charged: true #Works only for creepers
+      - name: "&4Cool &fCreeper"
+      - power: 4
+      - fire: true
+      - blockdamage: true
+    modifierRange: 10
+    modifier:
+      - ender: damage:1.5~3.5
+      - stacker: type:sand,height:4
+      - potion: type:poison,duration:30,level:1
+      - fire: duration:10~15
+      - transmutation: from:water;stationary_water,to:air,range:4
+      - spawn: type:wither,quantity:1,lifetime:30 #Set lifetime to -1 to remove it
+      - thunder: damage:true</code></pre>
