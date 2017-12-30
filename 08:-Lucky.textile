@@ -2,39 +2,71 @@ This part allows you to add a random reward for using the item (Only to player-r
 There are two types of animations: gui and none (No animations).
 
 Example:
-<pre><code>Lucky:
-  animation: gui
-  Gui:
-    title: "&cRandom &dRewards"
-    rows: 6
-    slot: 45,36,27,18,10,2,3,4,5,6,16,26,35,43,51,50,49,40,31
-    winSlot: 31
-    roll: 40
-    Items:
-      22,13:
-        id: stained_glass_pane
-        data: 13
-        name: '&7&lVVV'
-      30,29:
-        id: stained_glass_pane
-        data: 13
-        name: '&7&l-->'
-      32,33:
-        id: stained_glass_pane
-        data: 13
-        name: '&7&l<--'
-  Rewards:
-    First:
-      items:
-        - mobEgg
-      Preview:
-        id: monster_egg
-        data: creeper
-        name: "&2Cegg"
-      chance: 30
-    Second:
-      items:
-        - customPotion
-      Preview:
-        id: potion
-        name: "&7Potion"</code></pre>
+<pre><code>Item:
+  id: seeds
+  name: "&6HopeItems &f&lExample &fItem"
+  lore:
+    - "&7This is an example item from &6HoepItems"
+    - "&7It contains every reward you can get from this plugin!"
+  amount: 1
+  unbreakable: true
+  flag:
+    - hide_unbreakable
+    - hide_enchants
+  enchant:
+    - arrow_fire: 1
+    - durability: 1
+  Attribute:
+    #From 1.8
+    - attack_damage: value:1,slot:mainhand,operation:0
+    - knockback_resistance: value:1,slot:mainhand,operation:0
+    - movement_speed: value:1,slot:mainhand,operation:0
+    - max_health: value:1,slot:mainhand,operation:0
+    #From 1.9
+    - armor: value:1,slot:mainhand,operation:0
+    - attack_speed: value:1,slot:mainhand,operation:0
+    - luck: value:1,slot:mainhand,operation:0
+    #From 1.11
+    - armor_toughtness: value:1,slot:mainhand,operation:0
+  tag:
+    - customTag: "CoolTag"
+    
+all:
+  removeOnUse: true
+  Lucky:
+    animation: gui
+    Gui:
+      title: "&cRandom &dRewards"
+      rows: 6
+      slot: 45,36,27,18,10,2,3,4,5,6,16,26,35,43,51,50,49,40,31
+      winSlot: 31
+      roll: 40
+      Items:
+        22,13:
+          id: stained_glass_pane
+          data: 13
+          name: '&7&lVVV'
+        30,29:
+          id: stained_glass_pane
+          data: 13
+          name: '&7&l-->'
+        32,33:
+          id: stained_glass_pane
+          data: 13
+          name: '&7&l<--'
+    Rewards:
+      First:
+        items:
+          - mobEgg
+        Preview:
+          id: monster_egg
+          data: creeper
+          name: "&2Cegg"
+        chance: 30
+      Second:
+        items:
+          - customPotion
+        Preview:
+          id: potion
+          name: "&7Potion"
+        chance: 20</code></pre>
