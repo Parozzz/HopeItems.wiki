@@ -22,20 +22,3 @@ Whens:
 * blockDestroy: When a player destroys a custom block
 
 For a block to be saved as a custom block, the items must have one of the three when related (blockInteract, blockStep or blockDestroy)
-
-Example: 
-<pre><code>when:
-- interact
-- consume
-- splash
-- lingering
-- dispense
-- arrow
-- snowball
-- attackself
-- attackother
-- drop
-- dropOnGround
-- blockInteract
-- blockStep
-- blockDestroy</code></pre>
