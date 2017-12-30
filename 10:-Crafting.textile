@@ -1,4 +1,4 @@
-A recipe can be added to every item. You can add a shapeless, shaped or a furnace recipe.
+A recipe can be added to every item. You can add a shapeless, shaped or a furnace recipe. *RECIPES WILL NOT BE RELOADED USING THE /items reload COMMAND. WILL NEED THE SERVER TO BE RESTARTED*
 
 *Common Values:*
 * type: This is the type of the recipe. Can be Shaped / Shapeless / Furnace
