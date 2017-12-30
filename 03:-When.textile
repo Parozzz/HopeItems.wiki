@@ -38,7 +38,8 @@ Item:
     - arrow_fire: 1
     - durability: 1
       
-drop: #This is the when for this set of options. If you select ALL, effects will be triggered for every possible when. Otherwise, you can choose or multiple when splitted by a ","
+drop: #This is the when for this set of options. If you select ALL, effects will be triggered for every possible when.
+Otherwise, you can choose or multiple when splitted by a ","
   removeOnUse: false
   Action:
     player:
