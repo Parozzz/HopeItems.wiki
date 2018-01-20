@@ -10,7 +10,7 @@ Whens:
 * lingering: When a lingering potion hit the ground
 * dispense: When a dispenser tries to dispense the item (This does override "arrow")
 * projectile: When a projectile (Arrow, EnderPearl or Snowball) is launched. If it hits another player, effects will be triggered on them.
-  - Please note, it will not do the action if pvp is disabled.
+  - Please note, it will not perform the action if pvp is disabled.
   - In addition, if the projectile is launched and does not hit another player, it will perform the action on the player that launched the projectile.
 * armorequip: When a piece of equipment is equipped. Works also with skulls and pumpkin.
 * armorunequip: When a piece of equipment is removed.
