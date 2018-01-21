@@ -62,3 +62,26 @@ projectile:
   Action:
     player:
       - addPotion: type:slow,duration:5,level:20</code></pre>
+
+**Third Example**
+* This setup will create a "Strawberry".
+* The food uses a skull item to make it look like an actual strawberry, rather than a carrot named strawberry for example.
+* Players cannot place the food. If you want that, it is possible if you used a different setup.
+* The item will be removed when right clicked and will add either 3 or 4 food to the player.
+* If the player is not hungry, it will not allow the player to eat it and tell them they are not hungry.
+<pre><code>Item:
+  id: skull_item
+  data: 3
+  url: "http://textures.minecraft.net/texture/ebcd63ba973f616e8a1bfa427818e6f713df19614be1c50a546d4c67aeeaf"
+  name: "&cStrawberry"
+  lore:
+    - "&7A small"
+    - "&7red fruit"
+rightInteract:
+  removeOnUse: true
+  Action:
+    player:
+      - addFood: 3~4
+  Condition:
+    player:
+      - food: value:<20,message:&cYou are not hungry.</code></pre>
