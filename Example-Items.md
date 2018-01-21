@@ -3,7 +3,7 @@ Examples can be good to show the capabilities of the plugin, in addition to, hel
 There were some previous examples in the earlier sections, but many of them were providing all the features to show how they would look. These examples will not be focusing on showing all the features. Instead, provide some creative ideas of how the plugin could be used.
 
 
-First Example:
+**First Example:**
 * This setup will create a "Hunger Log"
 * It will feed a player 6 food when the player walks over it
 * The cooldown is for 10 seconds for players without a permission
