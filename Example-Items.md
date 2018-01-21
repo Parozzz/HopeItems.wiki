@@ -10,7 +10,7 @@ First Example:
   - Please note: the cooldown is for all blocks of the same type. For example, if a player steps on one hunger log then it will have that cooldown for any other hunger logs the player steps on too.
 * For players with the stated permissions, the cooldown takes less time.
 * Has many uses, such as helping players travel, level up acrobatics from the McMMO plugin, create AFK machines, and so much more!
-* Is crafted using this recipe: ![](http://cubeupload.com/im/KIo0f2.png)
+* Is crafted using this recipe: https://tinyurl.com/y75elj5w
 <pre><code>Item:
   id: log
   name: "&6Hunger Log"
