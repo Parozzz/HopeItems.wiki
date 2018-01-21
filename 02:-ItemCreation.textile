@@ -97,7 +97,7 @@ lore:
   - "&7Gives you some extra hearts"</code></pre>
 
 *MC 1.8 Potion*
-<pre><code>*MC 1.9+ Potion*
+<pre><code>*MC 1.8+ Potion*
 <pre><code>id: potion
 type: water
 effect:
