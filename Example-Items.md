@@ -35,10 +35,11 @@ blockStep:
 Crafting:
   type: shaped
   shape:
-    - oao
-    - odo
-    - oro
+    - opo # Log, Stone Pressure plate, Log
+    - odo # Log, Diamond, Log
+    - oro # Log, Redstone, Log
   material:
+    p: stone_plate
     o: log:0
     d: diamond:0
     r: redstone:0</code></pre>
