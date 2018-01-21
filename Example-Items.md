@@ -53,7 +53,7 @@ Crafting:
   - It does not support giving slowness to mobs.
   - If the snowball does not hit a player when thrown, it will give the potion effect to the player that threw the snowball.
 <pre><code>Item:
-  id: SNOW_BALL
+  id: snow_ball
   name: "&bIcy Snowball"
   lore:
     - "&7Icy fun for"
