@@ -40,7 +40,7 @@ Crafting:
     - odo # Log, Diamond, Log
     - oro # Log, Redstone, Log
   material:
-    p: stone_plate
+    p: stone_plate:0
     o: log:0
     d: diamond:0
     r: redstone:0</code></pre>
