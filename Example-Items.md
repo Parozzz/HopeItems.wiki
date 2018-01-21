@@ -23,7 +23,7 @@ First Example:
     - durability: 1
 Cooldown:
   default: 10 # 10 seconds
-  message: “&cYou must wait &d{time} &cbefore you can use this block again.”
+  message: '&c You must wait &d{time} &cbefore you can use this block again.'
   permissions: 
     hopeitems.hungerlog.rank1.cooldown: 5 # 5 seconds
     hopeitems.hungerlog.rank2.cooldown: 3 # 3 seconds
@@ -32,7 +32,7 @@ blockStep:
   Action:
     player:
       - addFood: 6
-      - message: “&dYou have been fed a bit.”
+      - message: '&d You have been fed a bit.'
 Crafting:
   type: shaped
   shape:
