@@ -44,3 +44,21 @@ Crafting:
     o: log:0
     d: diamond:0
     r: redstone:0</code></pre>
+
+**Second Example**
+* This setup will create an "Icy Snowball"
+* It will apply a slowness II potion effect for 5 seconds on a player upon impact.
+  - Please note: PvP must be enabled for this to work.
+* Please note that in the current version of this post (V2_3.2):
+  - It does not support giving slowness to mobs.
+  - If the snowball does not hit a player when thrown, it will give the potion effect to the player that threw the snowball.
+<pre><code>Item:
+  id: SNOW_BALL
+  name: "&bIcy Snowball"
+  lore:
+    - "&7Icy fun for"
+    - "&7the whole family"
+projectile:
+  Action:
+    player:
+      - addPotion: type:slow,duration:5,level:20</code></pre>
