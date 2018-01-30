@@ -25,14 +25,17 @@ Cooldown:
   default: 10 # 10 seconds
   message: '&c You must wait &d{time} &cbefore you can use this block again.'
   permissions: 
-    hopeitems.hungerlog.rank1.cooldown: 5 # 5 seconds
-    hopeitems.hungerlog.rank2.cooldown: 3 # 3 seconds
-    hopeitems.hungerlog.rank3.cooldown: 0 # no cooldown
+    - hopeitems.hungerlog.rank1.cooldown: 5 # 5 seconds
+    - hopeitems.hungerlog.rank2.cooldown: 3 # 3 seconds
+    - hopeitems.hungerlog.rank3.cooldown: 0 # no cooldown
 blockStep:
   Action:
     player:
       - addFood: 6
       - message: '&d You have been fed a bit.'
+  Condition:
+    player:
+      - food: value:<20,message:&cYou are not hungry.
 Crafting:
   type: shaped
   shape:
