@@ -3,10 +3,10 @@ There are some extra flag for controlling the item behavior.
 * enchantable: Allows removing the enchantability of the item. *This is item-wise, not when-wise*
 * chance: Allows adding a chance to happen for each when. This is counted as a condition in the execute command, so removing the conditions there will remove the chance aswell.
 * projectileDamageType: Allows you to select how the damage should be handled. There are possibilities: 
-Shooter: Always affect the shooter
-Damaged: Always and only affect the damaged
-Mutual: A mutual thing (Missed = shooter, hit = damaged)
-Both: Always affect both the shooter and the damaged (If hit)(edited)
+*Shooter*: Always affect the shooter
+*Damaged*: Always and only affect the damaged
+*Mutual*: A mutual thing (Missed = shooter, hit = damaged)
+*Both*: Always affect both the shooter and the damaged (If hit)(edited)
 By default will be mutual, but you can change it how you want.
 
 Example: 
