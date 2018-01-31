@@ -2,39 +2,46 @@ The same as conditions, actions are divided into three parts: actions that will 
 Please note: Actions will not work on mobs. For example, you cannot give a mob a potion effect.
 
 *player actions:*
-* addFood / setFood :> Add/Set food (Randomizable)
-* addSaturation /setSaturation :> Add/Set saturation (Randomizable)
-* setHealth / addHealth :> Add/Set health (Randomizable)
-* setExp / giveExp :> Add/Set exp (Randomizable)
-* setLevel / giveLevel :> Add/Set exp level (Randomizable)
-* setFly :> Set if the player can fly
-* setFire :> Set fire ticks of the player (Randomizable) (-1 to remove fire)
-* addPotion :> Add a potion effect to the player
-* "removePotion":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html :> Remove a potion effect from the player (Or use "all" for removing them all)
-* money :> Add/Remove money from the player (Use + / - to add / remove)
-* "setGamemode":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html :> Set the gamemode of the player
-* teleport :> Teleport the player to the selected coordinates
-* playerCommand :> Execute a command as the player (All placeholders valid)
-* consoleCommand :> Execute a command as the console (All placeholders valid)
-* opcommand :> Execute a command as op (All placeholders valid)
-* title :> Send a title and a subtitle to the player (All placeholders valid)
-* actionbar :> Send an actionBar to the player (All placeholders valid)
-* message :> Send a chat message to the player (All placeholders valid)
-* chat :> Make the player send a chat message (All placeholders valid)
+* addFood / setFood: Add/Set food (Randomizable)
+* addSaturation /setSaturation: Add/Set saturation (Randomizable)
+* setHealth / addHealth: Add/Set health (Randomizable)
+* setExp / giveExp: Add/Set exp (Randomizable)
+* setLevel / giveLevel: Add/Set exp level (Randomizable)
+* setFly: Set if the player can fly
+* setFire: Set fire ticks of the player (Randomizable) (-1 to remove fire)
+* addPotion: Add a potion effect to the player
+* "removePotion":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html: Remove a potion effect from the player (Or use "all" for removing them all)
+* money: Add/Remove money from the player (Use + / - to add / remove)
+* "setGamemode":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html: Set the gamemode of the player
+* teleport: Teleport the player to the selected coordinates
+* playerCommand: Execute a command as the player (All placeholders valid)
+* consoleCommand: Execute a command as the console (All placeholders valid)
+* opcommand: Execute a command as op (All placeholders valid)
+* title: Send a title and a subtitle to the player (All placeholders valid)
+* actionbar: Send an actionBar to the player (All placeholders valid)
+* message: Send a chat message to the player (All placeholders valid)
+* chat: Make the player send a chat message (All placeholders valid)
+
+The mob actions will be applied both to the player and to mobs. All this value below can be applied to the player actions either, but will be removed in a future update.
+*mob actions:*
+* setHealth / addHealth: Add/Set health (Randomizable)
+* setFire: Set fire ticks of the player/mob (Randomizable) (-1 to remove fire)
+* addPotion: Add a potion effect to the player/mob
+* "removePotion":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html :> Remove a potion effect from the player/mob (Or use "all" for removing them all)
 
 *player effect actions:*
-* sound :> Play a sound "1.9 Sound":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html "1.8 Sound":http://docs.codelanx.com/Bukkit/1.8/org/bukkit/Sound.html
-* particle :> Spawn a particle that can be seen only by the player
-* teleport :> Teleport the player to the involved location
+* sound: Play a sound "1.9 Sound":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html "1.8 Sound":http://docs.codelanx.com/Bukkit/1.8/org/bukkit/Sound.html
+* particle: Spawn a particle that can be seen only by the player
+* teleport: Teleport the player to the involved location
 
 *world effect actions:*
-* message :> Send a chat message to the whole world (Location placeholders valid)
-* actionbar :> Send an actionBar to the whole world (Location placeholders valid)
-* title :> Send a title and/or a subtitle to the whole world (Location placeholders valid)
-* thunder :> Spawn a thunder. Should it deal damage?
-* particle :> Spawn a particle that can be seen only by everyone
-* explosion :> Create an explosion
-* command :> Execute a command as the console (Location placeholders valid)
+* message: Send a chat message to the whole world (Location placeholders valid)
+* actionbar: Send an actionBar to the whole world (Location placeholders valid)
+* title: Send a title and/or a subtitle to the whole world (Location placeholders valid)
+* thunder: Spawn a thunder. Should it deal damage?
+* particle: Spawn a particle that can be seen only by everyone
+* explosion: Create an explosion
+* command: Execute a command as the console (Location placeholders valid)
 
 Example:
 <pre><code>Item:
