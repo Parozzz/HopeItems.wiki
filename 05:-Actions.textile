@@ -88,7 +88,6 @@ all:
       - setLevel: 1~5
       - setFly: true
       - money: 100
-      # - money: -200
       - setGamemode: survival
       - teleport: world:world,x:0,y:20,z:0
       - playercommand: tell &cI'm cool
@@ -105,7 +104,7 @@ all:
       - addPotion: type:jump,duration:300,level:2
       - removePotion: jump #all
     playerEffect:
-      #- sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
+      - sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
       - particle: name:spell_mob,effect:static,quantity:100
       - teleport: true
     worldEffect:
