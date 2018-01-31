@@ -42,6 +42,7 @@ The mob actions will be applied both to the player and to mobs. All this value b
 * particle: Spawn a particle that can be seen only by everyone
 * explosion: Create an explosion
 * command: Execute a command as the console (Location placeholders valid)
+* spawn: Spawn some mobs.
 
 Example:
 <pre><code>Item:
@@ -81,18 +82,13 @@ all:
       - setFood: 1~10
       - addSaturation: 1.5~2.5
       - setSaturation: 1.5~2.5
-      - setHealth: 5~10
-      - giveHealth: 5~10
       - giveExp: 50~100
       - setExp: 50~100
       - addLevel: 1~5
       - setLevel: 1~5
       - setFly: true
-      - setFire: -1
-      - addPotion: type:jump,duration:300,level:2
-      - removePotion: jump #all
       - money: 100
-      - money: -200
+      # - money: -200
       - setGamemode: survival
       - teleport: world:world,x:0,y:20,z:0
       - playercommand: tell &cI'm cool
@@ -102,18 +98,26 @@ all:
       - actionbar: "&fThis is an &6ActionBar!"
       - message: "&fThis is a &6chat &fmessage!"
       - chat: "&fYou all can find me in {world} at {x} {y} {z}!"
+    mob:
+      - setHealth: 5~10
+      - giveHealth: 5~10
+      - setFire: -1
+      - addPotion: type:jump,duration:300,level:2
+      - removePotion: jump #all
     playerEffect:
-      - sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
+      #- sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
       - particle: name:spell_mob,effect:static,quantity:100
       - teleport: true
     worldEffect:
+      - rangedpotion: type:jump,duration:300,level:2,range:10
       - message: "&fThis message will be displayed in &6{world}"
       - actionbar: "&fThis actionbar will be displayed in &6{world}"
       - title: title:&fThis title will be displayed,subtitle:&fin {world},in:10,stay:50,out:10
       - thunder: true
       - particle: name:spell_mob,effect:explosion,quantity:100
       - explosion: power:5,fire:true,damage:true
-      - command: spawnmob pig {world} {x} {y} {z}</code></pre>
+      - command: spawnmob pig {world} {x} {y} {z}
+      - spawn: type:pig,amount:3</code></pre>
 
 *Particle Configuration:*
 * name :> The name of the particle
