@@ -10,16 +10,18 @@ Conditions are divided into two groups: Player and Location. First will regulate
 *player conditions:*
 * permission :> Check if the player has a specific condition
 * "gamemode ":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html :> Check if the player has a specific gamemode
-* sneaking :> Checks if the player is sneaking
-* food :> Checks the food level of the player
-* exp :> Checks the exp amount of the player
-* level :> Checks the exp level of the player
-* money :> Checks the money of the player
+* sneaking: Checks if the player is sneaking
+* sprinting: Checks if the player is sprinting
+* hasPotion: Checks if the player has the specified potion type
+* food: Checks the food level of the player
+* exp: Checks the exp amount of the player
+* level: Checks the exp level of the player
+* money: Checks the money of the player
 
 *location conditions:*
-* world :> Checks the name of the world
-* ylevel :> Checks the y level
-* worldguard :> Checks for the worldguard region
+* world: Checks the name of the world
+* ylevel: Checks the y level
+* worldguard: Checks for the worldguard region
 
 Example:
 <pre><code>Item:
@@ -66,6 +68,8 @@ all: #This is the when for this set of options. If you select ALL, effects will 
       - permission: value:exampleitem.use,message:&cNo permission to use it
       - gamemode: value:creative,message:&cThe item need to be used in creative mode
       - sneaking: value:true,message:&cSneak next time!
+      - sprinting: value:true,message:&cSprint next time!
+      - hasPotion: value:jump
       - food: value:1~10,message:&cYou food bar is not in the right range! &f(1 to 10)
       - food: value:10,message:&cFood level is not right
       - food: value:>10,message:&cFood level is too high
