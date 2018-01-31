@@ -33,6 +33,9 @@ The mob actions will be applied both to the player and to mobs. All this value b
 * sound: Play a sound "1.9 Sound":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html "1.8 Sound":http://docs.codelanx.com/Bukkit/1.8/org/bukkit/Sound.html
 * particle: Spawn a particle that can be seen only by the player
 * teleport: Teleport the player to the involved location
+* rangedPotion: Hook into a clan plugin (If present, works anyway), and gives a potion to every mob/player in range filtering allied players
+* enemyPotion: Hook into a clan plugin, and gives the potion to every enemy player in range
+* allyPotion: Hook into a clan plugin, and gives the potion to every allied player in range
 
 *world effect actions:*
 * message: Send a chat message to the whole world (Location placeholders valid)
@@ -43,6 +46,7 @@ The mob actions will be applied both to the player and to mobs. All this value b
 * explosion: Create an explosion
 * command: Execute a command as the console (Location placeholders valid)
 * spawn: Spawn some mobs.
+* rangedPotion: Gives every mob/player in range the selected potion effect
 
 Example:
 <pre><code>Item:
@@ -88,6 +92,7 @@ all:
       - setLevel: 1~5
       - setFly: true
       - money: 100
+      # - money: -200
       - setGamemode: survival
       - teleport: world:world,x:0,y:20,z:0
       - playercommand: tell &cI'm cool
@@ -104,9 +109,11 @@ all:
       - addPotion: type:jump,duration:300,level:2
       - removePotion: jump #all
     playerEffect:
-      - sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
+      #- sound: name:ENTITY_EXPERIENCE_ORB_PICKUP,volume:1,pitch:1
       - particle: name:spell_mob,effect:static,quantity:100
       - teleport: true
+      - allyPotion: type:jump,duration:300,level:2,range:10
+      - enemyPotion: type:poison,duration:10,level:2,range:10
     worldEffect:
       - rangedpotion: type:jump,duration:300,level:2,range:10
       - message: "&fThis message will be displayed in &6{world}"
