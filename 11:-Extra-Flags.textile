@@ -32,7 +32,7 @@ Example2:
   lore:
     - "&7Hit something to give poisoning!"
 
-projectile: #This effects will be triggered for both projectile and dropongrond when
+projectile:
   removeOnUse: true
   projectileDamageType: damaged
   Action:
