@@ -69,8 +69,8 @@ projectile:
 
 **Third Example**
 * This setup will create a "Strawberry".
-* The food uses a skull item to make it look like an actual strawberry, rather than a carrot named strawberry for example.
-* Players cannot place the food. If you want that, it is possible if you used a different setup.
+* The food uses a skull item to make it look like an actual strawberry, rather than a carrot named strawberry.
+* Players cannot place the food.
 * The item will be removed when right clicked and will add either 3 or 4 food to the player.
 * If the player is not hungry, it will not allow the player to eat it and tell them they are not hungry.
 <pre><code>Item:
