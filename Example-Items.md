@@ -50,7 +50,7 @@ Crafting:
 
 **Second Example**
 * This setup will create an "Icy Snowball"
-* It will apply a slowness II potion effect for 5 seconds on a player upon impact.
+* It will apply a slowness II potion effect for 5 seconds on a player or mob upon impact.
   - Please note: If it doesn't work, make sure overridePvP is set to true in the config.
 <pre><code>Item:
   id: snow_ball
@@ -63,6 +63,8 @@ projectile:
   projectileDamageType: damaged
   Action:
     mob:
+      - addPotion: type:slow,duration:5,level:2
+    player:
       - addPotion: type:slow,duration:5,level:2</code></pre>
 
 **Third Example**
