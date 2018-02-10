@@ -89,3 +89,25 @@ rightInteract:
   Condition:
     player:
       - food: value:<20,message:&cYou are not hungry.</code></pre>
+
+**Fourth Example**
+* This example will create a "Flower of Restoration"
+* It gives level 1 regeneration for 8 seconds when right clicked.
+  - Please note that in the code it says "level:0". For programming, everything generally starts at 0 not 1. Meaning level 1 would be "level:0", level 2 would be "level:1", etc.
+* An important thing to note is the data will change the sub-type of the item. In this case, there are multiple flowers called "red_rose" so to choose an orange tulip, for example, the data needs to be 5. This is because the item id of orange tulips is 38**:5**.
+<pre><code>Item:
+  id: RED_ROSE
+  data: 5
+  name: "&cFlower of Restoration"
+  lore:
+    - "&7A flower grown by"
+    - "&7earth elementals"
+  flag:
+    - hide_enchants
+  enchant:
+    - durability: 1
+rightinteract:
+  removeOnUse: true
+  Action:
+    player:
+      - addPotion: type:regeneration,duration:8,level:0</code></pre>
