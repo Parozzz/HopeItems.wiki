@@ -2,7 +2,7 @@ You can create and customize almost all kind of item. Some items have special fl
 
 *Common flags:*
 * "id":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html: This flag changes the type of item.
-* data: This flag changes the durability of the item
+* data: This flag changes the durability of the item. Can also be used to change the sub-type of an item, such as with flowers.
 * name: This flag changes the name of the item.
 * lore: This list changes the lore of the item.
 * unbreakable: This flag adds the unbreakable tag to the item. MC1.9+
