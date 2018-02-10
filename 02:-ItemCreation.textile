@@ -39,7 +39,7 @@ In order: The first one (The value before :) is the Attribute Name. Can be choos
 * attack_speed(1.9+)
 * armor(1.9+)
 * luck(1.9+)
-* armor_toughtness(1.11+)
+* armor_toughness(1.11+)
 
 *Flags:*
 * value: The value of this modifier
@@ -75,7 +75,7 @@ Attribute: #Add attribute modifiers to the item
   - attack_speed: value:1,slot:mainhand,operation:0
   - luck: value:1,slot:mainhand,operation:0
   #From 1.11
-  - armor_toughtness: value:1,slot:mainhand,operation:0
+  - armor_toughness: value:1,slot:mainhand,operation:0
 Tags:
   - customTag: "CoolTag"
 </code></pre>
