@@ -116,4 +116,24 @@ rightinteract:
 * This example will create a "One Shot Wonder" arrow.
 * If it hits a mob, it will kill the mob instantly.
 * If it hits a player, it will kill the mob with that single shot.
-* If it misses, it will kill the player that shot the arrow. It's a strong arrow, but with great power comes great ~~responsibility~~ risk. 
+* If it misses, it will kill the player that shot the arrow. It's a strong arrow, but with great power comes great ~~responsibility~~ risk.
+* Requires a plugin that has the /kill command. Essentials and EssentialsX both provide this.
+<pre><code>Item:
+  id: arrow
+  name: "&6One Shot Wonder"
+  lore:
+    - "&7Ultimate power."
+    - "&7Just don't miss."
+  amount: 1
+  flag:
+    - hide_enchants
+  enchant:
+    - arrow_fire: 1
+projectile:
+  removeOnUse: true 
+  projectileDamageType: Mutual
+  Action:
+    player:
+      - opcommand: kill {player}
+    mob:
+      - addPotion: type:HARM,duration:10,level:20</code></pre>
