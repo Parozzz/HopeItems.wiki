@@ -111,3 +111,9 @@ rightinteract:
   Action:
     player:
       - addPotion: type:regeneration,duration:8,level:0</code></pre>
+
+**Fifth Example**
+* This example will create a "One Shot Wonder" arrow.
+* If it hits a mob, it will kill the mob instantly.
+* If it hits a player, it will kill the mob with that single shot.
+* If it misses, it will kill the player that shot the arrow. It's a strong arrow, but with great power comes great ~~responsibility~~ risk. 
