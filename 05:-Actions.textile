@@ -41,7 +41,7 @@ The mob actions will be applied both to the player and to mobs. All this value b
 * actionbar: Send an actionBar to the whole world (Location placeholders valid)
 * title: Send a title and/or a subtitle to the whole world (Location placeholders valid)
 * thunder: Spawn a thunder. Should it deal damage?
-* particle: Spawn a particle that can be seen only by everyone
+* particle: Spawn a particle that can be seen by everyone
 * explosion: Create an explosion
 * command: Execute a command as the console (Location placeholders valid)
 * spawn: Spawn some mobs.
