@@ -10,6 +10,7 @@ You can create and customize almost all kind of item. Some items have special fl
 * enchant: This list adds enchantments with their level to the item. ["Enchantment":https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html: Level]
 * tags: This list add some NBT Tags to the main item tag
 * attribute: This list adds NBT attributes to the item ("slot" flag has no use in 1.8)
+  - Note: Attributes are broken in v3_BETA1.3
 
 *Player Skull:*
 * "url":http://minecraft-heads.com/custom/heads: Add a custom skin to the player skull. *For this to work "id" must be "skull_item" and "data" set to 3*. To get the url of the head, go to "Minecraft-Head":https://minecraft-heads.com under the custom head section. Click a head, click on download and copy the url of the page above in this field.
